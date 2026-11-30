@@ -3,6 +3,9 @@ name: pages
 on:
   push:
     branches: [main]
+  workflow_run:
+    workflows: [snapshot]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -30,6 +33,12 @@ jobs:
           cp config.js _site/
           cp -r assets _site/
           cp -r lib _site/
+          BRANCH=$(node -e "import('./lib/repo-url.mjs').then(m => import('./config.js').then(c => process.stdout.write(m.dataBranchName(c.REPO_JSON_URL))))")
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch --depth=1 origin "$BRANCH"
+            git checkout FETCH_HEAD -- data
+            cp -r data _site/api
+          fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

@@ -1,5 +1,5 @@
 import { REPO_JSON_URL, IGNORED_PLUGIN_INTERNAL_NAMES } from '../config.js';
-import { rawUrl, groupRepoSlug } from '../lib/repo-url.mjs';
+import { groupRepoSlug } from '../lib/repo-url.mjs';
 import { el, mount } from './dom.js';
 import { renderTopBar } from './dashboard/topbar.js';
 import { renderHeroStats } from './dashboard/stats.js';
@@ -7,7 +7,6 @@ import { renderTrends, mountTrends } from './dashboard/trends.js';
 import { renderPluginTable } from './dashboard/table.js';
 import { renderBanner, renderEmptyState, renderSchemaError } from './dashboard/errors.js';
 
-const NINETY_DAYS_MS = 90 * 24 * 60 * 60 * 1000;
 const app = document.getElementById('app');
 
 const IGNORED_SET = new Set(IGNORED_PLUGIN_INTERNAL_NAMES ?? []);
@@ -27,9 +26,8 @@ async function fetchJson(url) {
   return res.json();
 }
 
-// Detects "owner/repo" of the repo currently serving the dashboard (where the
-// snapshot workflow committed the data branch). Returns null off github.io so
-// local dev can fall back to working-copy data instead of hitting the network.
+// Detects "owner/repo" of the repo currently serving the dashboard. Returns null
+// off github.io.
 function dashboardHostSlug() {
   const host = window.location.host;
   if (!host.endsWith('.github.io')) return null;
@@ -43,28 +41,16 @@ function actionsUrl() {
   return `https://github.com/${slug}/actions`;
 }
 
+// The Pages deploy publishes the data branch under api/; local dev serves the
+// working copy's gitignored data/ folder.
+const DATA_BASE = window.location.host.endsWith('.github.io') ? './api/' : './data/';
+
 async function loadLatest() {
-  const slug = dashboardHostSlug();
-  if (!slug) return fetchJson('./data/latest.json');
-  return fetchJson(rawUrl(slug, REPO_JSON_URL, 'data/latest.json'));
+  return fetchJson(`${DATA_BASE}latest.json`);
 }
 
 async function loadHistory() {
-  const slug = dashboardHostSlug();
-  if (!slug) return [];
-  let manifest;
-  try {
-    manifest = await fetchJson(rawUrl(slug, REPO_JSON_URL, 'data/history.json'));
-  } catch (err) {
-    if (err.status === 404) return [];
-    throw err;
-  }
-  const cutoff = Date.now() - NINETY_DAYS_MS;
-  const recent = (manifest.snapshots ?? [])
-    .filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n))
-    .filter((n) => Date.parse(n.replace('.json', 'T00:00:00Z')) >= cutoff)
-    .sort();
-  return Promise.all(recent.map((n) => fetchJson(rawUrl(slug, REPO_JSON_URL, `data/snapshots/${n}`))));
+  return fetchJson(`${DATA_BASE}history-90d.json`);
 }
 
 function renderFooter(snap) {
