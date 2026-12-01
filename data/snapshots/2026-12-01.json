@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-01T10:12:32.529Z",
+  "snapshotAt": "2026-12-01T11:11:48.740Z",
   "source": {
     "repoJsonUrl": "https://raw.githubusercontent.com/MTVirux/SeaOfTerror/main/repo.json",
     "groupRepo": "MTVirux/SeaOfTerror"
@@ -29,7 +29,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-11-14T17:02:41Z",
         "openIssues": 0,
         "latestRelease": {
@@ -67,7 +67,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-11-30T11:33:58Z",
         "openIssues": 0,
         "latestRelease": {
@@ -105,7 +105,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-11-14T17:02:11Z",
         "openIssues": 0,
         "latestRelease": {
@@ -143,7 +143,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-09-30T20:20:08Z",
         "openIssues": 0,
         "latestRelease": {
@@ -181,7 +181,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-11-15T05:44:25Z",
         "openIssues": 0,
         "latestRelease": {
@@ -219,23 +219,23 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
-        "lastCommitAt": "2026-11-29T16:36:21Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
+        "lastCommitAt": "2026-12-01T11:02:47Z",
         "openIssues": 31,
         "latestRelease": {
-          "tag": "v2.10.3.12",
-          "publishedAt": "2026-11-10T10:04:06Z"
+          "tag": "v2.10.4.0",
+          "publishedAt": "2026-12-01T11:02:43Z"
         },
-        "releaseCount90d": 6,
+        "releaseCount90d": 7,
         "releaseDownloads": {
-          "stable": 13415,
+          "stable": 13416,
           "testing": null
         },
         "ci": {
-          "status": "none",
+          "status": "success",
           "workflow": "IINACT build",
-          "runUrl": "https://github.com/marzent/IINACT/actions/runs/46330099739",
-          "ranAt": "2026-11-30T00:38:26Z"
+          "runUrl": "https://github.com/marzent/IINACT/actions/runs/46632460678",
+          "ranAt": "2026-12-01T11:02:52Z"
         }
       }
     },
@@ -257,7 +257,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-08-13T23:12:06Z",
         "openIssues": 0,
         "latestRelease": {
@@ -295,7 +295,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-08-15T03:26:48Z",
         "openIssues": 0,
         "latestRelease": {
@@ -333,7 +333,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-09-11T21:38:24Z",
         "openIssues": 0,
         "latestRelease": {
@@ -371,7 +371,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-01T10:12:32.529Z",
+        "fetchedAt": "2026-12-01T11:11:48.740Z",
         "lastCommitAt": "2026-11-14T17:02:30Z",
         "openIssues": 0,
         "latestRelease": {
@@ -393,7 +393,7 @@
     }
   ],
   "rateLimit": {
-    "remaining": 4969,
+    "remaining": 4936,
     "limit": 5000,
     "resetAt": "2026-12-01T11:12:32.000Z"
   },
