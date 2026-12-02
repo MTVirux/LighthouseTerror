@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-02T17:10:05.678Z",
+  "snapshotAt": "2026-12-02T18:14:59.729Z",
   "source": {
     "repoJsonUrl": "https://raw.githubusercontent.com/MTVirux/SeaOfTerror/main/repo.json",
     "groupRepo": "MTVirux/SeaOfTerror"
   },
   "groupRepo": {
-    "lastCommitAt": "2026-12-02T03:37:54Z",
+    "lastCommitAt": "2026-12-02T17:13:14Z",
     "openIssues": 0,
-    "manifestLastModifiedAt": "2026-12-02T03:37:54Z"
+    "manifestLastModifiedAt": "2026-12-02T17:13:14Z"
   },
   "plugins": [
     {
@@ -29,7 +29,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-11-14T17:02:41Z",
         "openIssues": 0,
         "latestRelease": {
@@ -67,7 +67,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-12-01T22:16:36Z",
         "openIssues": 0,
         "latestRelease": {
@@ -105,7 +105,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-11-14T17:02:11Z",
         "openIssues": 0,
         "latestRelease": {
@@ -143,7 +143,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-09-30T20:20:08Z",
         "openIssues": 0,
         "latestRelease": {
@@ -174,14 +174,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1794721464,
-        "downloadCount": 736,
+        "downloadCount": 737,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/DamageTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-11-15T05:44:25Z",
         "openIssues": 0,
         "latestRelease": {
@@ -219,7 +219,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-12-01T11:02:47Z",
         "openIssues": 31,
         "latestRelease": {
@@ -228,7 +228,7 @@
         },
         "releaseCount90d": 7,
         "releaseDownloads": {
-          "stable": 4838,
+          "stable": 4991,
           "testing": null
         },
         "ci": {
@@ -257,7 +257,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-08-13T23:12:06Z",
         "openIssues": 0,
         "latestRelease": {
@@ -295,7 +295,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-08-15T03:26:48Z",
         "openIssues": 0,
         "latestRelease": {
@@ -333,7 +333,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-09-11T21:38:24Z",
         "openIssues": 0,
         "latestRelease": {
@@ -371,7 +371,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-02T17:10:05.678Z",
+        "fetchedAt": "2026-12-02T18:14:59.729Z",
         "lastCommitAt": "2026-11-14T17:02:30Z",
         "openIssues": 0,
         "latestRelease": {
@@ -393,9 +393,9 @@
     }
   ],
   "rateLimit": {
-    "remaining": 4936,
+    "remaining": 4969,
     "limit": 5000,
-    "resetAt": "2026-12-02T17:13:08.000Z"
+    "resetAt": "2026-12-02T19:15:00.000Z"
   },
   "errors": []
 }
