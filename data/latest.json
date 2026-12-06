@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-06T21:07:27.488Z",
+  "snapshotAt": "2026-12-06T22:07:48.220Z",
   "source": {
     "repoJsonUrl": "https://raw.githubusercontent.com/MTVirux/SeaOfTerror/main/repo.json",
     "groupRepo": "MTVirux/SeaOfTerror"
   },
   "groupRepo": {
-    "lastCommitAt": "2026-12-06T20:56:51Z",
+    "lastCommitAt": "2026-12-06T21:47:15Z",
     "openIssues": 0,
-    "manifestLastModifiedAt": "2026-12-06T20:56:51Z"
+    "manifestLastModifiedAt": "2026-12-06T21:47:15Z"
   },
   "plugins": [
     {
@@ -29,7 +29,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-11-14T17:02:41Z",
         "openIssues": 0,
         "latestRelease": {
@@ -67,7 +67,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-12-01T22:16:36Z",
         "openIssues": 0,
         "latestRelease": {
@@ -105,7 +105,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-11-14T17:02:11Z",
         "openIssues": 0,
         "latestRelease": {
@@ -143,7 +143,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-09-30T20:20:08Z",
         "openIssues": 0,
         "latestRelease": {
@@ -174,14 +174,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1796565259,
-        "downloadCount": 749,
+        "downloadCount": 751,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/DamageTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-12-06T13:54:21Z",
         "openIssues": 0,
         "latestRelease": {
@@ -190,8 +190,8 @@
         },
         "releaseCount90d": 5,
         "releaseDownloads": {
-          "stable": 58,
-          "testing": 5
+          "stable": 59,
+          "testing": 6
         },
         "ci": {
           "status": "none",
@@ -219,7 +219,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-12-01T11:02:47Z",
         "openIssues": 31,
         "latestRelease": {
@@ -228,7 +228,7 @@
         },
         "releaseCount90d": 7,
         "releaseDownloads": {
-          "stable": 9104,
+          "stable": 9134,
           "testing": null
         },
         "ci": {
@@ -257,7 +257,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-08-13T23:12:06Z",
         "openIssues": 0,
         "latestRelease": {
@@ -288,14 +288,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1786764407,
-        "downloadCount": 0,
+        "downloadCount": 78,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/RelicTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-08-15T03:26:48Z",
         "openIssues": 0,
         "latestRelease": {
@@ -333,7 +333,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-09-11T21:38:24Z",
         "openIssues": 0,
         "latestRelease": {
@@ -371,7 +371,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-06T21:07:27.488Z",
+        "fetchedAt": "2026-12-06T22:07:48.220Z",
         "lastCommitAt": "2026-11-14T17:02:30Z",
         "openIssues": 0,
         "latestRelease": {
@@ -393,9 +393,9 @@
     }
   ],
   "rateLimit": {
-    "remaining": 4935,
+    "remaining": 4969,
     "limit": 5000,
-    "resetAt": "2026-12-06T21:08:38.000Z"
+    "resetAt": "2026-12-06T23:07:48.000Z"
   },
   "errors": []
 }
