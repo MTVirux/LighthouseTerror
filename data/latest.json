@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-10T21:09:46.521Z",
+  "snapshotAt": "2026-12-10T22:10:08.493Z",
   "source": {
     "repoJsonUrl": "https://raw.githubusercontent.com/MTVirux/SeaOfTerror/main/repo.json",
     "groupRepo": "MTVirux/SeaOfTerror"
   },
   "groupRepo": {
-    "lastCommitAt": "2026-12-10T19:33:34Z",
+    "lastCommitAt": "2026-12-10T22:09:52Z",
     "openIssues": 0,
-    "manifestLastModifiedAt": "2026-12-10T19:33:34Z"
+    "manifestLastModifiedAt": "2026-12-10T22:09:52Z"
   },
   "plugins": [
     {
@@ -29,7 +29,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-11-14T17:02:41Z",
         "openIssues": 0,
         "latestRelease": {
@@ -60,14 +60,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1796163394,
-        "downloadCount": 327,
+        "downloadCount": 328,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/MarketTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-12-01T22:16:36Z",
         "openIssues": 0,
         "latestRelease": {
@@ -105,7 +105,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-11-14T17:02:11Z",
         "openIssues": 0,
         "latestRelease": {
@@ -143,7 +143,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-09-30T20:20:08Z",
         "openIssues": 0,
         "latestRelease": {
@@ -181,14 +181,14 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-12-06T13:54:21Z",
         "openIssues": 0,
         "latestRelease": {
           "tag": "testing_1.3.0.2",
           "publishedAt": "2026-12-06T13:54:18Z"
         },
-        "releaseCount90d": 5,
+        "releaseCount90d": 3,
         "releaseDownloads": {
           "stable": 60,
           "testing": 7
@@ -219,7 +219,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-12-01T11:02:47Z",
         "openIssues": 31,
         "latestRelease": {
@@ -228,7 +228,7 @@
         },
         "releaseCount90d": 6,
         "releaseDownloads": {
-          "stable": 10621,
+          "stable": 10629,
           "testing": null
         },
         "ci": {
@@ -257,7 +257,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-08-13T23:12:06Z",
         "openIssues": 0,
         "latestRelease": {
@@ -295,7 +295,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-08-15T03:26:48Z",
         "openIssues": 0,
         "latestRelease": {
@@ -333,14 +333,14 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-09-11T21:38:24Z",
         "openIssues": 0,
         "latestRelease": {
           "tag": "1.0.0.7",
           "publishedAt": "2026-09-11T21:38:22Z"
         },
-        "releaseCount90d": 2,
+        "releaseCount90d": 0,
         "releaseDownloads": {
           "stable": 15,
           "testing": null
@@ -371,7 +371,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-10T21:09:46.521Z",
+        "fetchedAt": "2026-12-10T22:10:08.493Z",
         "lastCommitAt": "2026-11-14T17:02:30Z",
         "openIssues": 0,
         "latestRelease": {
@@ -393,9 +393,9 @@
     }
   ],
   "rateLimit": {
-    "remaining": 4935,
+    "remaining": 4969,
     "limit": 5000,
-    "resetAt": "2026-12-10T21:09:53.000Z"
+    "resetAt": "2026-12-10T23:10:08.000Z"
   },
   "errors": []
 }
