@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-14T15:10:44.287Z",
+  "snapshotAt": "2026-12-14T16:12:09.605Z",
   "source": {
     "repoJsonUrl": "https://raw.githubusercontent.com/MTVirux/SeaOfTerror/main/repo.json",
     "groupRepo": "MTVirux/SeaOfTerror"
   },
   "groupRepo": {
-    "lastCommitAt": "2026-12-14T11:30:37Z",
+    "lastCommitAt": "2026-12-14T15:39:16Z",
     "openIssues": 0,
-    "manifestLastModifiedAt": "2026-12-14T11:30:37Z"
+    "manifestLastModifiedAt": "2026-12-14T15:39:16Z"
   },
   "plugins": [
     {
@@ -22,14 +22,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1794675758,
-        "downloadCount": 1107,
+        "downloadCount": 1108,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/GlamorousTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-11-14T17:02:41Z",
         "openIssues": 0,
         "latestRelease": {
@@ -38,7 +38,7 @@
         },
         "releaseCount90d": 2,
         "releaseDownloads": {
-          "stable": 42,
+          "stable": 43,
           "testing": null
         },
         "ci": {
@@ -60,14 +60,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1796163394,
-        "downloadCount": 330,
+        "downloadCount": 331,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/MarketTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-12-01T22:16:36Z",
         "openIssues": 0,
         "latestRelease": {
@@ -76,7 +76,7 @@
         },
         "releaseCount90d": 7,
         "releaseDownloads": {
-          "stable": 26,
+          "stable": 27,
           "testing": 5
         },
         "ci": {
@@ -105,7 +105,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-11-14T17:02:11Z",
         "openIssues": 0,
         "latestRelease": {
@@ -136,14 +136,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1790798903,
-        "downloadCount": 123,
+        "downloadCount": 124,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/Kaleidoscope"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-09-30T20:20:08Z",
         "openIssues": 0,
         "latestRelease": {
@@ -152,7 +152,7 @@
         },
         "releaseCount90d": 2,
         "releaseDownloads": {
-          "stable": 31,
+          "stable": 32,
           "testing": null
         },
         "ci": {
@@ -181,7 +181,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-12-06T13:54:21Z",
         "openIssues": 0,
         "latestRelease": {
@@ -219,7 +219,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-12-01T11:02:47Z",
         "openIssues": 32,
         "latestRelease": {
@@ -228,7 +228,7 @@
         },
         "releaseCount90d": 6,
         "releaseDownloads": {
-          "stable": 11571,
+          "stable": 11582,
           "testing": null
         },
         "ci": {
@@ -257,7 +257,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-08-13T23:12:06Z",
         "openIssues": 0,
         "latestRelease": {
@@ -295,7 +295,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-08-15T03:26:48Z",
         "openIssues": 0,
         "latestRelease": {
@@ -333,7 +333,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-09-11T21:38:24Z",
         "openIssues": 0,
         "latestRelease": {
@@ -371,7 +371,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-14T15:10:44.287Z",
+        "fetchedAt": "2026-12-14T16:12:09.605Z",
         "lastCommitAt": "2026-11-14T17:02:30Z",
         "openIssues": 0,
         "latestRelease": {
@@ -393,9 +393,9 @@
     }
   ],
   "rateLimit": {
-    "remaining": 4958,
+    "remaining": 4979,
     "limit": 5000,
-    "resetAt": "2026-12-14T15:12:01.000Z"
+    "resetAt": "2026-12-14T17:12:09.000Z"
   },
   "errors": []
 }
