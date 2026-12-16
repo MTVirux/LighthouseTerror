@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-16T11:07:58.768Z",
+  "snapshotAt": "2026-12-16T12:11:09.000Z",
   "source": {
     "repoJsonUrl": "https://raw.githubusercontent.com/MTVirux/SeaOfTerror/main/repo.json",
     "groupRepo": "MTVirux/SeaOfTerror"
   },
   "groupRepo": {
-    "lastCommitAt": "2026-12-16T09:44:13Z",
+    "lastCommitAt": "2026-12-16T11:45:33Z",
     "openIssues": 0,
-    "manifestLastModifiedAt": "2026-12-16T09:44:13Z"
+    "manifestLastModifiedAt": "2026-12-16T11:45:33Z"
   },
   "plugins": [
     {
@@ -29,7 +29,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-11-14T17:02:41Z",
         "openIssues": 0,
         "latestRelease": {
@@ -53,7 +53,7 @@
       "internalName": "MarketTerror",
       "name": "Market Terror",
       "author": "MTVirux",
-      "iconUrl": "https://raw.githubusercontent.com/MTVirux/MarketTerror/develop/images/icon.png",
+      "iconUrl": "https://raw.githubusercontent.com/MTVirux/MarketTerror/main/images/icon.png",
       "manifest": {
         "stableVersion": "2.0.0.0",
         "testingVersion": "2.0.0.1",
@@ -67,8 +67,8 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
-        "lastCommitAt": "2026-12-15T19:19:40Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
+        "lastCommitAt": "2026-12-16T11:46:08Z",
         "openIssues": 0,
         "latestRelease": {
           "tag": "testing_2.0.0.1",
@@ -105,7 +105,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-11-14T17:02:11Z",
         "openIssues": 0,
         "latestRelease": {
@@ -143,8 +143,8 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
-        "lastCommitAt": "2026-09-30T20:20:08Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
+        "lastCommitAt": "2026-12-16T12:09:37Z",
         "openIssues": 0,
         "latestRelease": {
           "tag": "1.1.1.14",
@@ -156,10 +156,10 @@
           "testing": null
         },
         "ci": {
-          "status": "none",
-          "workflow": null,
-          "runUrl": null,
-          "ranAt": null
+          "status": "success",
+          "workflow": "Tests",
+          "runUrl": "https://github.com/MTVirux/Kaleidoscope/actions/runs/49793207253",
+          "ranAt": "2026-12-16T12:10:11Z"
         }
       }
     },
@@ -181,7 +181,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-12-06T13:54:21Z",
         "openIssues": 0,
         "latestRelease": {
@@ -219,7 +219,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-12-01T11:02:47Z",
         "openIssues": 32,
         "latestRelease": {
@@ -228,7 +228,7 @@
         },
         "releaseCount90d": 6,
         "releaseDownloads": {
-          "stable": 11934,
+          "stable": 11941,
           "testing": null
         },
         "ci": {
@@ -257,7 +257,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-08-13T23:12:06Z",
         "openIssues": 0,
         "latestRelease": {
@@ -295,7 +295,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-08-15T03:26:48Z",
         "openIssues": 0,
         "latestRelease": {
@@ -333,7 +333,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-09-11T21:38:24Z",
         "openIssues": 0,
         "latestRelease": {
@@ -371,7 +371,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-16T11:07:58.768Z",
+        "fetchedAt": "2026-12-16T12:11:09.000Z",
         "lastCommitAt": "2026-11-14T17:02:30Z",
         "openIssues": 0,
         "latestRelease": {
@@ -393,9 +393,9 @@
     }
   ],
   "rateLimit": {
-    "remaining": 4958,
+    "remaining": 4991,
     "limit": 5000,
-    "resetAt": "2026-12-16T11:08:22.000Z"
+    "resetAt": "2026-12-16T13:11:10.000Z"
   },
   "errors": []
 }
