@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-21T11:07:32.682Z",
+  "snapshotAt": "2026-12-21T12:12:19.223Z",
   "source": {
     "repoJsonUrl": "https://raw.githubusercontent.com/MTVirux/SeaOfTerror/main/repo.json",
     "groupRepo": "MTVirux/SeaOfTerror"
   },
   "groupRepo": {
-    "lastCommitAt": "2026-12-21T05:25:44Z",
+    "lastCommitAt": "2026-12-21T11:18:15Z",
     "openIssues": 0,
-    "manifestLastModifiedAt": "2026-12-21T05:25:44Z"
+    "manifestLastModifiedAt": "2026-12-21T11:18:15Z"
   },
   "plugins": [
     {
@@ -22,14 +22,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1794675758,
-        "downloadCount": 1108,
+        "downloadCount": 1109,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/GlamorousTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-11-14T17:02:41Z",
         "openIssues": 0,
         "latestRelease": {
@@ -60,14 +60,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1796163394,
-        "downloadCount": 332,
+        "downloadCount": 333,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/MarketTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-12-16T15:41:34Z",
         "openIssues": 0,
         "latestRelease": {
@@ -98,14 +98,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1794675729,
-        "downloadCount": 379,
+        "downloadCount": 380,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/CrystalTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-11-14T17:02:11Z",
         "openIssues": 0,
         "latestRelease": {
@@ -114,7 +114,7 @@
         },
         "releaseCount90d": 4,
         "releaseDownloads": {
-          "stable": 10,
+          "stable": 11,
           "testing": null
         },
         "ci": {
@@ -136,14 +136,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1790798903,
-        "downloadCount": 124,
+        "downloadCount": 125,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/Kaleidoscope"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-12-16T12:20:46Z",
         "openIssues": 0,
         "latestRelease": {
@@ -152,7 +152,7 @@
         },
         "releaseCount90d": 2,
         "releaseDownloads": {
-          "stable": 32,
+          "stable": 33,
           "testing": null
         },
         "ci": {
@@ -174,14 +174,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1796565259,
-        "downloadCount": 765,
+        "downloadCount": 766,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/DamageTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-12-06T13:54:21Z",
         "openIssues": 0,
         "latestRelease": {
@@ -190,7 +190,7 @@
         },
         "releaseCount90d": 3,
         "releaseDownloads": {
-          "stable": 70,
+          "stable": 71,
           "testing": 9
         },
         "ci": {
@@ -219,7 +219,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-12-18T11:49:08Z",
         "openIssues": 29,
         "latestRelease": {
@@ -228,7 +228,7 @@
         },
         "releaseCount90d": 6,
         "releaseDownloads": {
-          "stable": 6302,
+          "stable": 6341,
           "testing": null
         },
         "ci": {
@@ -250,14 +250,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1785366294,
-        "downloadCount": 72,
+        "downloadCount": 73,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/TempoTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-08-13T23:12:06Z",
         "openIssues": 0,
         "latestRelease": {
@@ -266,7 +266,7 @@
         },
         "releaseCount90d": 0,
         "releaseDownloads": {
-          "stable": 26,
+          "stable": 27,
           "testing": null
         },
         "ci": {
@@ -288,14 +288,14 @@
         "dalamudApiLevel": 15,
         "testingDalamudApiLevel": 15,
         "lastUpdate": 1786764407,
-        "downloadCount": 80,
+        "downloadCount": 81,
         "isHide": false,
         "isTestingExclusive": false,
         "repoUrl": "https://github.com/MTVirux/RelicTerror"
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-08-15T03:26:48Z",
         "openIssues": 0,
         "latestRelease": {
@@ -304,7 +304,7 @@
         },
         "releaseCount90d": 0,
         "releaseDownloads": {
-          "stable": 50,
+          "stable": 51,
           "testing": null
         },
         "ci": {
@@ -333,7 +333,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-09-11T21:38:24Z",
         "openIssues": 0,
         "latestRelease": {
@@ -371,7 +371,7 @@
       },
       "github": {
         "ok": true,
-        "fetchedAt": "2026-12-21T11:07:32.682Z",
+        "fetchedAt": "2026-12-21T12:12:19.223Z",
         "lastCommitAt": "2026-11-14T17:02:30Z",
         "openIssues": 0,
         "latestRelease": {
@@ -393,9 +393,9 @@
     }
   ],
   "rateLimit": {
-    "remaining": 4958,
+    "remaining": 4979,
     "limit": 5000,
-    "resetAt": "2026-12-21T11:08:21.000Z"
+    "resetAt": "2026-12-21T13:12:20.000Z"
   },
   "errors": []
 }
